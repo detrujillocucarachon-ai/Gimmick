@@ -23,4 +23,4 @@ app.all(`/*`, async (req, res) => {
     file.handler(req, res, path);
 });
 
-app.listen(4460, () => console.log(`gimmick @ http://localhost:4460`));
+app.listen(process.env.PORT || 4460, () => console.log(`gimmick @ http://localhost:4460`));
